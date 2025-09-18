@@ -1,0 +1,39 @@
+{
+  "nav": {
+    "home": "Home",
+    "products": "Products",
+    "contact": "Contact",
+    "login": "Login",
+    "signup": "Sign Up",
+    "cart": "Cart",
+    "marketplace": "Marketplace",
+    "about": "About"
+  },
+  "home": {
+    "title": "Welcome to Greenloop",
+    "subtitle": "Sustainable products for everyday life",
+    "shopNow": "Shop Now"
+  },
+  "footer": {
+    "subscriptionTitle": "Stay In The Circular Economy Loop",
+    "subscriptionSubtitle": "UPDATES ON AVAILABLE INDUSTRIAL BY-PRODUCTS",
+    "subscribeBtn": "Subscribe",
+    "aboutTitle": "About GreenLoop",
+    "aboutText": "GreenLoop is a B2B circular marketplace enabling industries to source and supply secondary materials, diverting waste from landfills and reducing raw material costs & emissions.",
+    "supportTitle": "Support",
+    "faq": "FAQ",
+    "privacy": "Privacy Policy",
+    "help": "Help",
+    "contact": "Contact",
+    "materialsTitle": "Materials",
+    "metals": "Metals & Alloys",
+    "minerals": "Minerals & Ash",
+    "polymers": "Polymers & Plastics",
+    "organic": "Organic Residues",
+    "contactUsTitle": "Contact Us",
+    "phone": "Phone",
+    "email": "Email",
+    "rights": "All rights reserved",
+    "madeBy": "Created with love"
+  }
+}

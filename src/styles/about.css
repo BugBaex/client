@@ -1,0 +1,54 @@
+/* About Page Styles (clean) */
+.about-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 4rem;
+  line-height: 1.55;
+  color: var(--text-primary, #123524);
+}
+
+.about-hero { text-align: center; margin-bottom: 2.5rem; }
+
+.about-hero h1 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  background: linear-gradient(90deg, var(--primary,#049A3F), var(--accent,#05D159));
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  margin-bottom: 0.75rem;
+}
+
+.about-hero .tagline { font-size: 1.1rem; color: var(--text-secondary,#2d5a41); }
+
+.about-grid { display: grid; gap: 1.75rem; grid-template-columns: repeat(auto-fit,minmax(250px,1fr)); margin-bottom: 2.5rem; }
+
+.about-block {
+  background: var(--surface,#f3faf5);
+  border: 1px solid var(--border,#d3e9d9);
+  border-radius: 10px;
+  padding: 1.1rem 1rem 1.15rem;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.04);
+  transition: border-color .25s, box-shadow .25s, transform .25s;
+}
+
+.about-block:hover { border-color: var(--primary,#049A3F); box-shadow: 0 4px 14px -6px rgba(0,0,0,0.12); transform: translateY(-3px); }
+
+.about-block h2 { font-size: 1.05rem; letter-spacing: .5px; margin: 0 0 .65rem; color: var(--primary,#049A3F); text-transform: uppercase; font-weight: 600; }
+
+.about-block p, .about-block li { font-size: .9rem; }
+
+.about-block ul { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: .4rem; }
+
+.about-block ul li { position: relative; padding-left: 1.05rem; }
+
+.about-block ul li:before { content: ""; width: 7px; height: 7px; background: var(--accent,#05D159); border-radius: 50%; position: absolute; left: 0; top: .45rem; box-shadow: 0 0 0 3px rgba(5,209,89,0.15); }
+
+.about-footer { text-align: center; font-size: .8rem; color: var(--text-secondary,#2d5a41); opacity: .85; }
+
+@media (prefers-color-scheme: dark) {
+  .about-page { color: var(--text-primary-dark,#e2f5e9); }
+  .about-block { background: #0f1f16; border-color: #1b3a28; }
+  .about-block h2 { color: var(--accent,#05D159); }
+  .about-block ul li:before { box-shadow: 0 0 0 3px rgba(5,209,89,0.25); }
+  .about-footer { color: #b7d9c5; }
+}
